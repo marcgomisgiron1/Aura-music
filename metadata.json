@@ -1,0 +1,6 @@
+{
+  "name": "Aura Music",
+  "description": "Busca cualquier canción del mundo, escúchala y guárdala para reproducirla sin conexión.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
